@@ -1,0 +1,20 @@
+[project]
+name = "receipt-scanner-backend"
+version = "0.1.0"
+description = "FastAPI backend that extracts structured data from receipt images with a Claude vision model"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.49.0",
+    "fastapi[standard]>=0.115.0",
+    "pydantic>=2.9.0",
+    "python-multipart>=0.0.12",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
